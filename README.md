@@ -1,5 +1,4 @@
-```markdown
-# 🔥 dbz-realtime-simulator
+# 🔥 KAME-HAME-HAA
 
 <p align="center">
   <img src="https://img.shields.io/badge/Vibe-Certified-ff69b4.svg?style=for-the-badge" alt="Vibe Check Passed">
@@ -46,17 +45,17 @@ pip install opencv-python mediapipe pygame numpy
 
 MediaPipe needs its brain files in the exact same directory as your script. Run these commands in your terminal to download them instantly:
 
-```bash
+``bash
 wget [https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task](https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/1/hand_landmarker.task)
 wget [https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task](https://storage.googleapis.com/mediapipe-models/face_landmarker/face_landmarker/float16/1/face_landmarker.task)
 
-```
+``
 
 ### 3. Drop Your Assets
 
 Make sure your directory looks exactly like this:
 
-```text
+``text
 ├── dbz_simulator.py
 ├── hairs.png
 ├── hand_landmarker.task
@@ -64,14 +63,14 @@ Make sure your directory looks exactly like this:
 ├── kamehameha_charge.mp3
 └── kamehameha_release.mp3
 
-```
+``
 
 ### 4. Run It Flex It
 
-```bash
+``bash
 python dbz_simulator.py
 
-```
+``
 
 ---
 
@@ -89,8 +88,4 @@ python dbz_simulator.py
 This entire project was coded, calibrated, and finalized by **MUSTAFA** alone.
 Feel free to drop a ⭐ if this code cleared your acne, fixed your posture, and turned you Super Saiyan.
 
-* **GitHub:** [@KhizarDoingProgramming](https://www.google.com/search?q=https://github.com/KhizarDoingProgramming)
-
-```
-
-```
+ **GitHub:** [@KhizarDoingProgramming](https://www.google.com/search?q=https://github.com/KhizarDoingProgramming)
